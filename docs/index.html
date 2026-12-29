@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awesome Web3 On-Chain Analytics, Smart Contract AI Auditing & DeFi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div class="wrap hdr-bar">
+      <a class="brand" href="#top" id="resetHome">
+        <span class="brand-tag">ONCHAIN & AUDIT</span>
+        <strong>awesome-web3-onchain-security-ai</strong>
+        <span class="sync-txt" id="syncTxt">同步中...</span>
+      </a>
+      <nav class="nav-links">
+        <a id="repoLink" href="https://github.com/RosenFFF/awesome-web3-onchain-security-ai" target="_blank" rel="noopener">GitHub 源码</a>
+        <a id="indexLink" href="https://github.com/RosenFFF/awesome-web3-onchain-security-ai/blob/main/INDEX.md" target="_blank" rel="noopener">全量索引表</a>
+        <a id="submitLink" class="btn-acc" href="https://github.com/RosenFFF/awesome-web3-onchain-security-ai/issues/new/choose" target="_blank" rel="noopener">+ 补充资源</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <section class="hero">
+      <div>
+        <h1>Awesome Web3 On-Chain Analytics, Smart Contract AI Auditing & DeFi</h1>
+        <p id="heroSub">Web3 链上聪明钱分析、智能合约 AI 安全审计与 DeFi 基础设施全景库：Dune 链上数据、Smart Money 监控、Foundry/Slither 形式化验证、审计竞赛赏金与 Web3 Agent</p>
+      </div>
+      <div class="kpis" id="kpiGrid"></div>
+    </section>
+
+    <section class="arch-box">
+      <div class="sec-head">
+        <div>
+          <h2>Web3 链上数据情报与智能合约安全审计 4 大矩阵</h2>
+          <p class="sec-sub">聚焦技术含量与美金回报最高的链上数据分析及智能合约安全审计赛道，点击任意模块直达核心开源武器。</p>
+        </div>
+        <button id="clearCatBtn" class="btn-ghost" hidden>显示全部 12 方向</button>
+      </div>
+      <div class="layers-wrap" id="layersWrap"></div>
+    </section>
+
+    <section class="brief" id="briefBox" hidden>
+      <div class="brief-top">
+        <div>
+          <h2 id="briefTitle"></h2>
+          <p id="briefSummary"></p>
+        </div>
+        <div class="brief-btns">
+          <a id="briefMdLink" class="btn-acc" href="#" target="_blank" rel="noopener">阅读完整 Markdown 专题</a>
+          <button id="briefCloseBtn" class="btn-ghost" type="button">返回全部</button>
+        </div>
+      </div>
+      <div class="brief-cols">
+        <div class="brief-card"><h3>实操落地步骤</h3><ol id="briefSteps"></ol></div>
+        <div class="brief-card"><h3>未来留空追踪槽位</h3><ul id="briefWatch"></ul></div>
+      </div>
+    </section>
+
+    <section class="toolbar">
+      <input type="search" id="searchInput" class="search-inp" placeholder="搜索项目、工具、工作流、关键词、标签或命令（按 / 聚焦）..." autocomplete="off" />
+      <div class="tb-right">
+        <select id="typeSelect" aria-label="资源类型"><option value="all">全部类型</option></select>
+        <select id="levelSelect" aria-label="推荐度">
+          <option value="all">全部推荐度</option>
+          <option value="必看核心">必看核心</option>
+          <option value="强烈推荐">强烈推荐</option>
+          <option value="前沿追踪">前沿追踪</option>
+          <option value="进阶扩展">进阶扩展</option>
+        </select>
+        <select id="sortSelect" aria-label="排序">
+          <option value="default">方向推荐序</option>
+          <option value="stars">Stars 最高</option>
+          <option value="recent">最近更新</option>
+          <option value="name">名称排序</option>
+        </select>
+        <div class="vtabs" role="tablist">
+          <button class="vtab active" data-view="table" role="tab" aria-selected="true">索引表</button>
+          <button class="vtab" data-view="cards" role="tab" aria-selected="false">卡片</button>
+          <button class="vtab" data-view="monetize" role="tab" aria-selected="false">变现路径图</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="res-bar">
+      <span id="resCount">载入中...</span>
+      <button id="resetAllBtn" class="clr-btn" hidden>清除筛选</button>
+    </div>
+
+    <section id="mainHost"></section>
+
+    <section class="backlog-sec">
+      <div class="sec-head">
+        <div>
+          <h2>未来更新留空槽位与每周自动同步</h2>
+          <p class="sec-sub">内置 GitHub Actions 每周一 10:00 (UTC+8) 自动刷新全部开源仓库实时 Stars 并巡检新晋高星项目写入待审核池。</p>
+        </div>
+        <a id="backlogLink" class="btn-ghost" href="https://github.com/RosenFFF/awesome-web3-onchain-security-ai/blob/main/BACKLOG.md" target="_blank" rel="noopener">打开 BACKLOG 与空白模板</a>
+      </div>
+      <div class="slot-grid" id="slotGrid"></div>
+    </section>
+  </main>
+
+  <div class="modal" id="detailModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <div class="modal-head">
+        <div><span class="pill" id="mType"></span><h3 id="mTitle"></h3></div>
+        <button id="mClose" class="x-btn" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body" id="mBody"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

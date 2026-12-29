@@ -1,0 +1,20 @@
+{
+  "last_scan_at": "2026-12-29T10:38:26Z",
+  "reserved_slots": [
+    {
+      "slot_id": "W3-01",
+      "category": "ai-smart-contract-auditing",
+      "topic": "Solana (Rust/Anchor) 与 Move 语言智能合约 AI 安全审计专项工具",
+      "status": "待补充",
+      "notes": "扩充非 EVM 高性能公链合约审计工具链"
+    },
+    {
+      "slot_id": "W3-02",
+      "category": "audit-contests-reports",
+      "topic": "Solodit 高危真实审计漏洞模式（Oracle 操纵 / 精度丢失 / 重入）速查卡",
+      "status": "待补充",
+      "notes": "持续归纳最新 DeFi 逻辑漏洞分类"
+    }
+  ],
+  "auto_discovered": []
+}

@@ -1,0 +1,40 @@
+name: Scheduled Knowledge Hub Update
+
+on:
+  schedule:
+    # 每周一 UTC 02:00（北京时间周一 10:00）自动刷新 Stars、巡检新趋势并重渲染文档与可视化门户
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Refresh metadata, discover new candidates & render docs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/scheduled_update.py
+
+      - name: Commit and push automated updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git add -A
+            git commit -m "chore(auto-sync): weekly metadata refresh & candidate discovery ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "No changes detected."
+          fi

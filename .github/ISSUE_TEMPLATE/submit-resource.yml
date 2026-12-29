@@ -1,0 +1,33 @@
+name: 提交新资源 / 扩充留空槽位
+description: 向本知识库推荐新的开源项目、Skill、论文、教程、工作流或变现案例
+title: "[收录建议] "
+labels: ["enhancement", "resource-submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 资源名称
+      placeholder: 例如：UI UX Pro Max / SWE-agent / 小红书自动化 SOP
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 官方链接或 GitHub 地址
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: 建议归属分类（或预留槽位 ID）
+      placeholder: 例如：01 / agent-skills / FE-SLOT-01
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 核心价值与亮点说明
+      placeholder: 请简述这个资源解决了什么问题、为什么值得收录、是否有实操命令或模板。
+    validations:
+      required: true

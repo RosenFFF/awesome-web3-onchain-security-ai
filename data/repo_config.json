@@ -1,0 +1,21 @@
+{
+  "repo_key": "web3",
+  "owner": "RosenFFF",
+  "repo_name": "awesome-web3-onchain-security-ai",
+  "repo_url": "https://github.com/RosenFFF/awesome-web3-onchain-security-ai",
+  "pages_url": "https://rosenfff.github.io/awesome-web3-onchain-security-ai/",
+  "title": "Awesome Web3 On-Chain Analytics, Smart Contract AI Auditing & DeFi",
+  "subtitle": "Web3 链上聪明钱分析、智能合约 AI 安全审计与 DeFi 基础设施全景库：Dune 链上数据、Smart Money 监控、Foundry/Slither 形式化验证、审计竞赛赏金与 Web3 Agent",
+  "github_description": "Web3 链上数据分析与智能合约 AI 安全审计全景库：Dune/Flipside/Subgraph 链上数据、聪明钱监控、Foundry/Slither/Echidna + LLM 合约漏洞审计、Code4rena/Immunefi 审计竞赛与 Web3 Agent 框架（含可视化门户与定时更新）",
+  "topics": [
+    "web3",
+    "smart-contract-security",
+    "solidity",
+    "onchain-analytics",
+    "defi",
+    "foundry",
+    "auditing",
+    "awesome-list"
+  ],
+  "overview_mermaid": "flowchart LR\n    D[\"01 链上数据与索引<br>RPC / Subgraph / Dune SQL\"] --> S[\"02 聪明钱与异动监控<br>钱包画像 / 鲸鱼告警 Bot\"] --> A[\"03 智能合约 AI 审计<br>Foundry / Slither / 模糊测试\"] --> B[\"04 审计竞赛与 Web3 Agent<br>Code4rena / Immunefi / 链上Agent\"]"
+}

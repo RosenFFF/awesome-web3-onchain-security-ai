@@ -1,0 +1,17 @@
+[
+  {
+    "label": "Smart Contract Auditing & Fuzzing",
+    "query": "smart contract audit llm OR solidity static analyzer fuzzing stars:>80 pushed:>2025-01-01",
+    "target_category": "ai-smart-contract-auditing"
+  },
+  {
+    "label": "Blockchain Indexers & Analytics",
+    "query": "ethereum indexer rust typescript OR onchain analytics open source stars:>150 pushed:>2025-06-01",
+    "target_category": "blockchain-indexers-etl"
+  },
+  {
+    "label": "Web3 AI Agent Toolkits",
+    "query": "onchain agent kit OR web3 mcp server stars:>80 pushed:>2025-06-01",
+    "target_category": "web3-ai-agent-kits"
+  }
+]
